@@ -111,6 +111,7 @@ a {
 /* Hero */
 .hero {
   padding-top: 50px;
+  padding-bottom: 79px;
 }
 
 .hero .body {
@@ -293,4 +294,67 @@ a {
   font-size: 1rem;
   font-weight: 500;
   margin-left: -8px;
+}
+/* Features */
+.features {
+  margin-top: 130px;
+}
+
+.features .body {
+  padding-right: 146px;
+}
+
+.features .features-content {
+  max-width: 591px;
+}
+
+.features .note {
+  color: #767e7e;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 18px;
+}
+
+.features .features-content .heading {
+  color: #0d1111;
+  font-size: 4.2rem;
+  font-weight: 700;
+  line-height: 1.33;
+  margin-bottom: 18px;
+}
+
+.features .features-content .desc {
+  color: #767e7e;
+  font-size: 1.8rem;
+  font-weight: 400;
+}
+
+.features .features-list {
+  display: flex;
+  margin-top: 80px;
+  gap: 200px;
+}
+
+.features .features-item .icon {
+  margin-bottom: 26px;
+}
+
+.features .features-item .title {
+  color: #0d1111;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.features .features-item .desc {
+  color: #9da6a5;
+
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1.6875;
+}
+
+.features .features-item:last-child .desc {
+  width: 224px;
 }
